@@ -447,8 +447,8 @@
                 "id": 26820798,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T21:08:28Z",
-                "open_issues": 61,
+                "last_commit": "2026-11-28T21:05:55Z",
+                "open_issues": 63,
                 "owner": "avajs",
                 "repo": "ava",
                 "stars": 20822,
@@ -512,7 +512,7 @@
                 "open_issues": 27,
                 "owner": "tapjs",
                 "repo": "tapjs",
-                "stars": 2427,
+                "stars": 2428,
                 "topics": [
                   "assert",
                   "bdd",
@@ -742,7 +742,7 @@
                 "open_issues": 135,
                 "owner": "sstephenson",
                 "repo": "bats",
-                "stars": 7096,
+                "stars": 7095,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:01:05.479Z"
@@ -1067,7 +1067,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:26:38.303Z",
+    "last_updated": "2026-11-28T22:07:53.830Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for the Test Anything Protocol",
