@@ -448,7 +448,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-29T20:23:25Z",
-                "open_issues": 59,
+                "open_issues": 60,
                 "owner": "avajs",
                 "repo": "ava",
                 "stars": 20822,
@@ -700,13 +700,13 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "100% pure-Fish test runner",
+                "description": "A test runner for Fish",
                 "homepage": null,
                 "id": 31851515,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:12:19Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T11:19:01Z",
+                "open_issues": 1,
                 "owner": "jorgebucaran",
                 "repo": "fishtape",
                 "stars": 386,
@@ -1067,7 +1067,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:09:01.020Z",
+    "last_updated": "2026-12-01T05:45:32.010Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for the Test Anything Protocol",
