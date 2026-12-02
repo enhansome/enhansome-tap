@@ -448,7 +448,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-29T20:23:25Z",
-                "open_issues": 60,
+                "open_issues": 59,
                 "owner": "avajs",
                 "repo": "ava",
                 "stars": 20822,
@@ -491,7 +491,7 @@
                 "open_issues": 20,
                 "owner": "tape-testing",
                 "repo": "tape",
-                "stars": 5800,
+                "stars": 5799,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:01:05.479Z"
@@ -705,7 +705,7 @@
                 "id": 31851515,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:19:01Z",
+                "last_commit": "2026-12-02T11:15:27Z",
                 "open_issues": 1,
                 "owner": "jorgebucaran",
                 "repo": "fishtape",
@@ -742,7 +742,7 @@
                 "open_issues": 135,
                 "owner": "sstephenson",
                 "repo": "bats",
-                "stars": 7095,
+                "stars": 7094,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:01:05.479Z"
@@ -1067,7 +1067,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:45:32.010Z",
+    "last_updated": "2026-12-02T13:05:47.732Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for the Test Anything Protocol",
